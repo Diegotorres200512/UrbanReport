@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #c7ecee, #95afc0);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.about-container {
+  font-family: 'Segoe UI', sans-serif;
+  color: #2d3436;
+  margin-left: 30px;
+  background-color: #fff;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* Centra horizontalmente */
+  justify-content: flex-start;
+  padding: 40px;
+  text-align: center;
+}
+
+.about-header {
+  width: 100%;
+  max-width: 900px;     /* Limita el ancho */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.about-logo {
+  display: flex;
+  align-items: center;
+  gap: 180px;
+}
+
+.about-logo img {
+  width: 100px;
+  height: 100px;
+  margin-right: 49 px;
+}
+
+.about-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.about-buttons button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gray-btn {
+  background-color: #ccc;
+}
+
+.blue-btn {
+  background-color: #0066ff;
+  color: white;
+}
+
+.yellow-btn {
+  background-color: #f4b400;
+  color: white;
+}
+
+.about-content {
+  max-width: 700px;
+  text-align: left;
+  margin-bottom: 3rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
